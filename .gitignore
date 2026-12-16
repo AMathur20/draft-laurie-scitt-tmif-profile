@@ -1,0 +1,11 @@
+# 1. Ignore the lib directory and everything in it
+lib/
+
+# 2. If you want to strictly ignore all files in the root that aren't .md,
+# but allow standard build/temp files to be ignored, do this:
+# (Only ignores files in the root directory)
+/*
+!/.gitignore
+!/*.md
+!/README.md
+!/CONTRIBUTING.md
